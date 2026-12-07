@@ -11,7 +11,7 @@ default-run = "kimera-gui"
 anyhow = "1.0.104"
 base64 = "0.23.1"
 clap = { version = "4.6.7", features = ["derive"] }
-eframe = "0.37.0"
+eframe = "0.38.0"
 image = { version = "0.25.10", default-features = false, features = ["jpeg", "png", "tiff", "webp"] }
 rfd = "0.18.0"
 serde = { version = "1.0.229", features = ["derive"] }
